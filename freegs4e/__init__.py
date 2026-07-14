@@ -36,7 +36,7 @@ from importlib import metadata
 
 __version__ = metadata.version("freegs4e")
 
-from . import control, jtor, machine, plotting
+from . import control, jtor, machine, plotting, jtor_play_0713, jtor_play_0714
 from .dump import OutputFile
 from .equilibrium import Equilibrium
 from .picard import solve

@@ -10,3 +10,33 @@
 .DS_Store
 build/
 dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Conda environment files or local environment
+.env
+
+# VS Code local settings
+.vscode/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Simulation outputs
+output/
+results/
+*.log
+
+*.egg-info/
