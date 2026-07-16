@@ -21,6 +21,8 @@ freegs4e/fieldtracer.py
 freegs4e/geqdsk.py
 freegs4e/gradshafranov.py
 freegs4e/jtor.py
+freegs4e/jtor_play_0713.py
+freegs4e/jtor_play_0714.py
 freegs4e/machine.py
 freegs4e/multi_coil.py
 freegs4e/multigrid.py
