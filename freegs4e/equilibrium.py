@@ -1016,7 +1016,9 @@ class Equilibrium:
 		)
 
 		# Start from the magnetic axis
-		Rindex_axis = np.argmin(abs(self.R[:, 0] - self.Rmagnetic()))
+		#Rindex_axis = np.argmin(abs(self.R[:, 0] - self.Rmagnetic()))
+		Rindex_axis = np.argmin(abs(self.R[:, 0] - self._profiles.opt[0][0]))
+
 
 		# Inner separatrix
 		# Get the maximum index where psi > 1 in the R index range from 0 to Rindex_axis
