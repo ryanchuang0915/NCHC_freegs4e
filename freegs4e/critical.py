@@ -1172,6 +1172,20 @@ def find_safety(
     # Get variables for loop integral around flux surface
     r = psisurf[:, :, 0]
     z = psisurf[:, :, 1]
+    #for r1, z1 in zip(r[0], z[0]):
+    #    print(f"psi:{psinorm[0]} surface point({r1},{z1})")
+    #print(f"psi:{psinorm[0]} surface point:")
+    '''
+    import matplotlib.pyplot as plt
+    fig1, ax1 = plt.subplots(1, 1, figsize=(4, 8), dpi=80)
+    ax1.grid(True, which='both')
+    ax1.plot(r[0], z[0])
+    ax1.set_title(f'q:{psinorm[0]} sample pts')
+    plt.tight_layout()
+    plt.show()
+    #print(r)
+    #print(z)
+    '''
     fpol = eq.fpol(psirange[:]).reshape(npsi, 1)
     Br = eq.Br(r, z)
     Bz = eq.Bz(r, z)

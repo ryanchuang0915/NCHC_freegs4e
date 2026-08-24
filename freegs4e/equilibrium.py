@@ -786,7 +786,7 @@ class Equilibrium:
 
 		# convert to a scalar if only single output
 		if len(q) == 1:
-			return np.asscalar(q)
+			return q.item()
 
 		return q
 
